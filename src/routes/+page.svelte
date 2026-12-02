@@ -9,6 +9,8 @@
 </p>
 <p>
   Some other things I'm interested in are typesetting, video games, linguistics, <a
-    href="https://github.com/chezbgone/dotfiles">customizing my computer</a
-  >, (Neo)vim, and Linux (Arch and NixOS).
+    href="https://github.com/chezbgone/dotfiles"
+  >
+    customizing my computer
+  </a>, (Neo)vim, and Linux (Arch and NixOS).
 </p>
