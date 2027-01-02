@@ -2,6 +2,9 @@
   import "@fontsource/noto-sans";
   import "../app.css";
   import { resolve } from "$app/paths";
+  import type { LayoutProps } from "./$types";
+
+  let { children }: LayoutProps = $props();
 
   const tabs = [
     { title: "Home", href: "/" },
@@ -22,7 +25,7 @@
   </nav>
 </header>
 <main>
-  <slot />
+  {@render children()}
 </main>
 <footer></footer>
 
